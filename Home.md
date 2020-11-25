@@ -4,10 +4,9 @@ Here you will find documentation, tips, and tricks for using the [https://www.bi
 ***
 
 * [[BiblePaths API Reference]]
-
-
-[Privacy Policy](https://www.biblepaths.net/privacy)
-[About BiblePaths](https://www.biblepaths.net/about)
+* [Login and Register](https://www.biblepaths.net/howto/register)
+* [Privacy Policy](https://www.biblepaths.net/privacy)
+* [About BiblePaths](https://www.biblepaths.net/about)
 
 
 
