@@ -3,7 +3,7 @@ Here you will find documentation, tips, and tricks for using the [https://www.bi
 
 ***
 
-* 
+* [[API Reference]]
 
 
 [Privacy Policy](https://www.biblepaths.net/privacy)
