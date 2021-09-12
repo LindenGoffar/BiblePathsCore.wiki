@@ -7,6 +7,13 @@ Here you will find documentation, tips, and tricks for using the [https://www.bi
 * [Login and Register](https://www.biblepaths.net/howto/register)
 * [Privacy Policy](https://www.biblepaths.net/privacy)
 * [About BiblePaths](https://www.biblepaths.net/about)
+* [[Frequently Asked Questions]]
+
+# Pathfinder Bible Experience Reference
+The [Pathfinder Bible Experience Quiz App (https://biblepaths.net/PBE)] is designed for use by teams preparing for Pathfinder Bible Experience, for more information on this youth program see: https://www.clubministries.org/pathfinders/pathfinder-bible-experience/
+
+ 
+
 
 
 
