@@ -6,7 +6,7 @@ The Pathfinder Bible Experience (PBE) quiz app is designed for use by teams or i
 3. Login if prompted, see [[Login and Register]]
 4. Select **Add a Quiz**
 5. Provide a **Name** to uniquely identify the Quiz
-6. Select a **Book or Book List**, more on Book Lists below. 
+6. Select a **Book or Book List**.
 7. Select **Save Quiz**
 
 ## Host a Quiz ## 
@@ -35,3 +35,24 @@ Quiz Templates allow a host to customize a quiz by specifying which books/chapte
 10. Select **Save Quiz Template**
 
 Note: For even greater control you the **Advanced Editor** allows you to specify the template in JSON format which can be built through automation. 
+
+## Create a new Template based quiz ## 
+1. Navigate to https://biblepaths.net/PBE
+2. Select **Host a Quiz**
+3. Login if prompted, see [[Login and Register]]
+4. Select **Add a Quiz**
+5. Provide a **Name** to uniquely identify the Quiz
+6. Select a **Quiz Template**
+7. Select **Save Quiz**
+
+## Define a new Book List ##
+Book Lists provide a convenient way to group books together. It is not uncommon for PBE teams to have to learn more then one book in a year, Book Lists are used to simplify the management of Quizzes and Templates. _Note: Book Lists can only be defined by a PBE Moderator_
+1. 1. Navigate to https://biblepaths.net/PBE
+2. Select **Host a Quiz**
+3. Login if prompted, see [[Login and Register]]
+4. Select **Book Lists**
+5. Select **Manage Book Lists**
+6. Select **Add Book List**
+7. Specify a **Name** then select a **Book**.
+8. Select **Add Another Book** to add additional books
+9. Select **Save Book List**
