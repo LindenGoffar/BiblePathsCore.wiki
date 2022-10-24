@@ -16,6 +16,7 @@ The [Pathfinder Bible Experience Quiz App](https://biblepaths.net/PBE) is design
 
 * [[Add PBE Questions]]
 * [[Host a PBE Quiz]]
+* [[Add a Quiz Template using JSON input]]
 
  
 
