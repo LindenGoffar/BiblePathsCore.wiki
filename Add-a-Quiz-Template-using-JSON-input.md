@@ -12,9 +12,11 @@ It is common for PBE teams to assign chapters to individual team members, and th
 1. Scroll to the bottom of the "Configure Quiz Template" page and select "Advanced Editor"
 2. You will need to populate the text box with a JSON string using the following format:
  
-**Format: ** [{"BookName":"<Book Name>","Chapter":3},...]
+**Format:** [{"BookName":"<Book Name>","Chapter":3},...]
+
 **Example:** [ {"BookName":"Hebrews","Chapter":3},
 {"BookName":"1 Peter", "Chapter":2} ]
+
 **Note:** 0 = "Random Chapter", 1000 = "SDA Bible Commentary"
 
 3. Select "Apply Question Changes" to populate the question details above. 
